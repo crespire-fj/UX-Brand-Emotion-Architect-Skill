@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Brand Emotion Architect"
+  short_description: "Audit UX for context fit, brand emotion, and workflow friction"
+  default_prompt: "Use $ux-brand-emotion-architect to audit this interface artifact, prototype, or workflow for context-aware UX fit, emotional tone, brand alignment, standards-vs-behavior gaps, evidence limits, and prioritized improvements."
